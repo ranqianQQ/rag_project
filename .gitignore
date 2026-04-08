@@ -1,0 +1,16 @@
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+logs/
+.chroma/
+chroma_db/
+agent/chroma_db/
+rag/chroma_db/
+*.sqlite3
+*.bin
+.env
+.venv/
+venv/
